@@ -1,0 +1,19 @@
+np{
+  "region": "eu-north-1",
+  "profile": "KetiKetelauri",
+  "configuration": "Release",
+  "framework": "net8.0",
+  "function-name": "GeocodeLambda",
+  "package-type": "Zip",
+  "function-handler": "GeocodeLambda.Api::GeocodeLambda.Api.LambdaEntryPoint::FunctionHandlerAsync",
+  "function-memory-size": 512,
+  "function-role": "arn:aws:iam::872714978955:role/GeocodeLambdaRole",
+  "function-timeout": 30,
+  "function-runtime": "dotnet8",
+  "function-architecture": "x86_64",
+  "function-subnets": "",
+  "function-security-groups": "",
+  "tracing-mode": "PassThrough",
+  "environment-variables": "\u0022GOOGLE_GEOCODE_API_KEY\u0022=\u0022AIzaSyAjrq6yVTaUaaOH9qGeIQEp52ZRsJB-qUU\u0022;\u0022DDB_TABLE_NAME\u0022=\u0022GeocodeCache\u0022;\u0022CACHE_TTL_DAYS\u0022=\u002230\u0022",
+  "image-tag": ""
+}
